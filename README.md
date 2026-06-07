@@ -201,4 +201,4 @@ python src/deployment/onnx_exporter.py
 **Garima Patel**
 - M.S. Business Analytics — University of North Texas
 - B.S. Artificial Intelligence
-- [LinkedIn](https://linkedin.com/in/garimapatel) | [Portfolio](https://garimapatel.dev)
+- [LinkedIn](https://linkedin.com/in/garimapatel-ai) | [GitHub](https://github.com/garimapatel-ai)
