@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Data (large files — add specific small samples if needed)
+data/raw/
+data/processed/
+data/models/
+data/plots/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ML experiment tracking
+mlruns/
+wandb/
+*.mlflow
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Secrets
+.env
+*.key
+
+# Claude Code internals
+.claude/

@@ -1,0 +1,89 @@
+data:
+  n_frames: 50000
+  img_size: 640
+  lidar_points: 120000
+  num_classes: 8
+  class_names:
+    - car
+    - truck
+    - pedestrian
+    - cyclist
+    - motorcycle
+    - bus
+    - traffic_sign
+    - traffic_light
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+  data_dir: data
+
+perception:
+  img_size: 640
+  num_classes: 8
+  fpn_out_channels: 256
+  num_anchors: 3
+  conf_threshold: 0.3
+  nms_threshold: 0.45
+  max_detections: 100
+  lidar_range: 100.0
+  voxel_size: [0.2, 0.2, 0.4]
+  max_points_per_voxel: 32
+  fusion_method: attention
+
+prediction:
+  max_objects: 32
+  feature_dim: 64
+  hidden_dim: 256
+  num_layers: 2
+  prediction_horizon: 10
+  history_length: 20
+  dt: 0.1
+  num_heads: 8
+  num_transformer_layers: 3
+  dropout: 0.1
+
+decision:
+  state_dim: 128
+  action_dim: 8
+  hidden_dim: 256
+  lr_actor: 0.0003
+  lr_critic: 0.001
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_epsilon: 0.2
+  entropy_coeff: 0.01
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  emergency_brake_ttc: 2.0
+  min_follow_distance: 5.0
+
+training:
+  epochs: 30
+  batch_size: 16
+  lr: 0.001
+  weight_decay: 0.01
+  grad_clip: 10.0
+  scheduler: cosine
+  warmup_epochs: 3
+  save_dir: data/models
+  log_interval: 50
+
+deployment:
+  onnx_opset: 17
+  trt_fp16: true
+  trt_int8: false
+  max_batch_size: 4
+  max_latency_ms: 50.0
+  model_dir: data/models
+
+mlflow:
+  tracking_uri: mlruns
+  experiment_name: autonomous-vehicle-ai
+
+wandb:
+  project: autonomous-vehicle-ai
+  entity: null
+
+seed: 42
+device: auto
