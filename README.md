@@ -145,10 +145,35 @@ autonomous-vehicle-ai/
 | Inference Latency | **38ms** |
 | Frames Processed | **500K+** |
 
+---
+
+## 🖼️ Visualizations
+
+### Bird's Eye View — Live Scene
+> Ego vehicle (cyan), surrounding objects color-coded by class, planned path (green), predicted trajectories (red dashed)
+
+![Bird's Eye View Scene](assets/bev_scene.png)
+
+---
+
+### Multi-Modal Trajectory Prediction
+> Historical track (grey) → 3 predicted future modes (red shades) vs ground truth (green)
+
+![Trajectory Prediction](assets/trajectory_prediction.png)
+
+---
+
+### Training Progress
+> Object detection loss convergence and mAP@50 improvement across epochs
+
+![Training Curves](assets/training_curves.png)
+
+---
+
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/garimapatel/autonomous-vehicle-ai.git
+git clone https://github.com/garimapatel-ai/autonomous-vehicle-ai.git
 cd autonomous-vehicle-ai
 pip install -r requirements.txt
 
